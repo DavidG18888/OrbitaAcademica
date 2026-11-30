@@ -33,7 +33,7 @@ No ejecutar ambos scripts en la misma base. No ejecutar el script de reinicio so
 
 ## Variables de entorno
 
-- `TURSO_DATABASE_URL`: URL `libsql://...`.
+- `TURSO_DATABASE_URL`: 
 - `TURSO_AUTH_TOKEN`: token de Turso.
 - `ADMIN_USER`: usuario inicial de administración.
 - `ADMIN_PASSWORD`: contraseña inicial segura del administrador.
